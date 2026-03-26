@@ -8,5 +8,9 @@ jobs:
     steps:
       - name: Print Greeting
         run: echo "Hello World"
+      - name: Print Multiline
+        run: |
+          echo "Line 1"
+          echo "Line 2"
       - name: Print Good Bye
         run: echo "Done - bye!"
